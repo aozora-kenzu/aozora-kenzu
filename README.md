@@ -11,16 +11,16 @@
   <a href="https://github.com/aozora-kenzu"><img src="https://badges.botsec.dev/badge/Kolaka%2C%20Indonesia-0D1117?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"></a>
 </p>
 
+<p align="center">
+  <img src="https://badges.botsec.dev/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#">
+  <img src="https://badges.botsec.dev/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10">
+  <img src="https://badges.botsec.dev/badge/Avalonia-12-8B5CF6?style=flat-square&logo=avaloniaui&logoColor=white" alt="Avalonia">
+  <img src="https://badges.botsec.dev/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://badges.botsec.dev/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
+  <img src="https://badges.botsec.dev/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://badges.botsec.dev/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+  <img src="https://badges.botsec.dev/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://badges.botsec.dev/badge/Windows-10%20%2F%2011-0078D6?style=flat-square" alt="Windows">
+</p>
+
 I'm Aozora Kenzu (**AKZ Team**). I build small, fast desktop utilities for Windows developers: runtime and package managers, local dev stacks, MCP/tunnel tooling, and file utilities. Most apps ship as a single portable `.exe` — download, run, done. No installer, no admin rights, no leftover clutter.
-
-## Stack
-
-![C#](https://badges.botsec.dev/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET 10](https://badges.botsec.dev/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Avalonia](https://badges.botsec.dev/badge/Avalonia-12-8B5CF6?style=flat-square&logo=avaloniaui&logoColor=white)
-![Rust](https://badges.botsec.dev/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Go](https://badges.botsec.dev/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![TypeScript](https://badges.botsec.dev/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PHP](https://badges.botsec.dev/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Node.js](https://badges.botsec.dev/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Windows](https://badges.botsec.dev/badge/Windows-10%20%2F%2011-0078D6?style=flat-square)
