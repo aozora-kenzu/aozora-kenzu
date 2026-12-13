@@ -14,7 +14,7 @@
 <p align="center">
   <img src="https://badges.botsec.dev/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#">
   <img src="https://badges.botsec.dev/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10">
-  <img src="https://badges.botsec.dev/badge/Avalonia-12-8B5CF6?style=flat-square&logo=avaloniaui&logoColor=white" alt="Avalonia">
+  <img src="https://badges.botsec.dev/badge/Avalonia-8B5CF6?style=flat-square&logo=avaloniaui&logoColor=white" alt="Avalonia">
   <img src="https://badges.botsec.dev/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
   <img src="https://badges.botsec.dev/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
   <img src="https://badges.botsec.dev/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
