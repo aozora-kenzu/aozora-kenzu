@@ -8,7 +8,6 @@
 
 <p align="center">
   <a href="https://botsec.dev"><img src="https://badges.botsec.dev/badge/botsec.dev-0D1117?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://github.com/aozora-kenzu?tab=followers"><img src="https://badges.botsec.dev/github/followers/aozora-kenzu?style=flat-square&label=Followers" alt="Followers"></a>
   <a href="https://github.com/aozora-kenzu"><img src="https://badges.botsec.dev/badge/Kolaka%2C%20Indonesia-0D1117?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"></a>
 </p>
 
