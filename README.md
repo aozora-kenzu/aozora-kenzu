@@ -24,5 +24,3 @@
 </p>
 
 I'm Aozora Kenzu (**AKZ Team**). I build small, fast desktop utilities for Windows developers: runtime and package managers, local dev stacks, MCP/tunnel tooling, and file utilities. Most apps ship as a single portable `.exe` — download, run, done. No installer, no admin rights, no leftover clutter.
-
-![Alt](https://repobeats.axiom.co/api/embed/5773ba6fb2eaa9cce5ee56534cdce79d3866f0e2.svg "Repobeats analytics image")
