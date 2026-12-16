@@ -55,6 +55,14 @@
     "2026-12-13": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-14": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-15": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "BotSec-TempMail-Desktop": {
@@ -169,8 +177,8 @@
       "uniques": 0
     },
     "2026-12-15": {
-      "count": 0,
-      "uniques": 0
+      "count": 2,
+      "uniques": 1
     }
   },
   "DomaiNation": {
@@ -227,6 +235,14 @@
       "uniques": 0
     },
     "2026-12-13": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-14": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-15": {
       "count": 0,
       "uniques": 0
     }
@@ -287,6 +303,14 @@
     "2026-12-13": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-14": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-15": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "EnvStackUI_v2": {
@@ -343,6 +367,14 @@
       "uniques": 0
     },
     "2026-12-13": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-14": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-15": {
       "count": 0,
       "uniques": 0
     }
@@ -455,12 +487,12 @@
       "uniques": 0
     },
     "2026-12-14": {
-      "count": 0,
-      "uniques": 0
+      "count": 2,
+      "uniques": 2
     },
     "2026-12-15": {
-      "count": 0,
-      "uniques": 0
+      "count": 3,
+      "uniques": 3
     }
   },
   "IP-Threats-Collections": {
@@ -519,6 +551,14 @@
     "2026-12-13": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-14": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-15": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "MCPilotUI": {
@@ -575,6 +615,14 @@
       "uniques": 0
     },
     "2026-12-13": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-14": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-15": {
       "count": 0,
       "uniques": 0
     }
@@ -693,6 +741,14 @@
     "2026-12-13": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-14": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-15": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "Terminal-Beautifier": {
@@ -750,6 +806,14 @@
     },
     "2026-12-13": {
       "count": 9,
+      "uniques": 1
+    },
+    "2026-12-14": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-12-15": {
+      "count": 1,
       "uniques": 1
     }
   },
@@ -867,6 +931,14 @@
     "2026-12-13": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-14": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-15": {
+      "count": 2,
+      "uniques": 1
     }
   },
   "WinFTP": {
@@ -1097,6 +1169,14 @@
       "uniques": 0
     },
     "2026-12-13": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-14": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-15": {
       "count": 0,
       "uniques": 0
     }
