@@ -7,8 +7,8 @@
 <p align="center"><strong>Portable Windows developer tools — zero-install, zero WebView2.</strong></p>
 
 <p align="center">
-  <a href="https://botsec.dev"><img src="https://badges.botsec.dev/badge/botsec.dev-0D1117?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://github.com/aozora-kenzu"><img src="https://badges.botsec.dev/badge/Kolaka%2C%20Indonesia-0D1117?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"></a>
+  <a href="https://botsec.dev"><img src="https://badges.botsec.dev/badge/botsec.dev-21262D?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://github.com/aozora-kenzu"><img src="https://badges.botsec.dev/badge/Kolaka%2C%20Indonesia-21262D?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"></a>
   <img src="https://badges.botsec.dev/views/badge?id=aozora-kenzu" alt="Profile views">
   <img src="profile/repo-views.svg" alt="Repo views">
 </p>

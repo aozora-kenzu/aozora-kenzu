@@ -70,7 +70,7 @@ def render_badge(total):
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="20" '
         f'role="img" aria-label="{text}"><title>{text}</title>'
-        f'<rect width="{width}" height="20" fill="#0d1117"/>'
+        f'<rect width="{width}" height="20" fill="#21262d"/>'
         '<g transform="translate(5,3)" fill="none" stroke="#fff" stroke-width="1.3">'
         '<path d="M1 3.2A1.2 1.2 0 0 1 2.2 2h3l1.6 2H11.8A1.2 1.2 0 0 1 13 5.2v5.6a1.2 1.2 0 0 1-1.2 1.2H2.2A1.2 1.2 0 0 1 1 10.8z"/>'
         "</g>"
