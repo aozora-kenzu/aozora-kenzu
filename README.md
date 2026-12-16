@@ -10,6 +10,7 @@
   <a href="https://botsec.dev"><img src="https://badges.botsec.dev/badge/botsec.dev-0D1117?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://github.com/aozora-kenzu"><img src="https://badges.botsec.dev/badge/Kolaka%2C%20Indonesia-0D1117?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"></a>
   <img src="https://badges.botsec.dev/views/badge?id=aozora-kenzu" alt="Profile views">
+  <img src="profile/repo-views.svg" alt="Repo views">
 </p>
 
 <p align="center">
@@ -25,6 +26,10 @@
 </p>
 
 I'm Aozora Kenzu (**AKZ Team**). I build small, fast desktop utilities for Windows developers: runtime and package managers, local dev stacks, MCP/tunnel tooling, and file utilities. Most apps ship as a single portable `.exe` — download, run, done. No installer, no admin rights, no leftover clutter.
+
+<p align="center">
+  <img src="https://github.com/aozora-kenzu/aozora-kenzu/blob/main/github-metrics.svg" alt="Metrics">
+</p>
 
 <p align="center">
   <img src="profile/streak.svg" alt="GitHub Streak">
