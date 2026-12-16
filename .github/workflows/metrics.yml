@@ -15,9 +15,20 @@ jobs:
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: aozora-kenzu
           template: classic
-          base: header, repositories
+          base: repositories
           config_timezone: Asia/Makassar
           plugin_languages: yes
           plugin_languages_details: bytes-size, percentage
           plugin_languages_limit: 8
           plugin_languages_sections: most-used
+          extras_css: |
+            svg { color: #8b949e; }
+            h1, h2, h3 { color: #58a6ff; }
+            .field.language.details small, .field.license.details small { color: #8b949e; }
+            :root {
+              --color-calendar-graph-day-bg: #161b22;
+              --color-calendar-graph-day-L1-bg: #0e4429;
+              --color-calendar-graph-day-L2-bg: #006d32;
+              --color-calendar-graph-day-L3-bg: #26a641;
+              --color-calendar-graph-day-L4-bg: #39d353;
+            }
