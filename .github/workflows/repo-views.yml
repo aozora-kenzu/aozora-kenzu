@@ -5,6 +5,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: repo-views
+  cancel-in-progress: false
 jobs:
   repo-views:
     runs-on: ubuntu-latest
@@ -19,5 +22,18 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/repo-views.json profile/repo-views.svg
-          git diff --cached --quiet || git commit -m "Update repository views"
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Update repository views"
+          for attempt in 1 2 3 4 5; do
+            if git push; then
+              echo "Push succeeded on attempt ${attempt}."
+              exit 0
+            fi
+            echo "Push rejected (attempt ${attempt}); rebasing onto latest main..."
+            git pull --rebase origin main
+            sleep $((attempt * 5))
+          done
           git push
