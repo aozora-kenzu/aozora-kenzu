@@ -121,6 +121,10 @@
     "2026-12-15": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-16": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "BotSec-TempMail-Desktop": {
@@ -187,6 +191,10 @@
     "2026-12-15": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-16": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "Build-Cleaner": {
@@ -245,6 +253,10 @@
     "2026-12-15": {
       "count": 2,
       "uniques": 1
+    },
+    "2026-12-16": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "DomaiNation": {
@@ -379,6 +391,10 @@
       "uniques": 0
     },
     "2026-12-15": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-16": {
       "count": 0,
       "uniques": 0
     }
@@ -579,6 +595,10 @@
     "2026-12-15": {
       "count": 3,
       "uniques": 3
+    },
+    "2026-12-16": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "IP-Threats-Collections": {
@@ -715,6 +735,10 @@
     "2026-12-15": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-16": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "MeNote": {
@@ -788,6 +812,68 @@
     }
   },
   "MuGenAI": {
+    "2026-12-03": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-04": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-05": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-06": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-07": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-08": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-09": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-14": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-15": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-16": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-17": {
+      "count": 0,
+      "uniques": 0
+    }
+  },
+  "MuGenAI-CEF": {
     "2026-12-04": {
       "count": 0,
       "uniques": 0
@@ -909,6 +995,68 @@
     "2026-12-15": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-16": {
+      "count": 0,
+      "uniques": 0
+    }
+  },
+  "SplitConnect": {
+    "2026-12-04": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-05": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-06": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-07": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-08": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-09": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-14": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-15": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-16": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "Terminal-Beautifier": {
@@ -1115,6 +1263,10 @@
     "2026-12-15": {
       "count": 2,
       "uniques": 1
+    },
+    "2026-12-16": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "WinFTP": {
@@ -1171,6 +1323,10 @@
       "uniques": 0
     },
     "2026-12-15": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-16": {
       "count": 0,
       "uniques": 0
     }
@@ -1239,6 +1395,10 @@
     "2026-12-15": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-16": {
+      "count": 2,
+      "uniques": 1
     }
   },
   "Windows-Path-Manager": {
@@ -1303,6 +1463,10 @@
       "uniques": 0
     },
     "2026-12-15": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-16": {
       "count": 0,
       "uniques": 0
     }
@@ -1441,6 +1605,10 @@
     "2026-12-15": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-16": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "mcpilot-server": {
@@ -1497,6 +1665,10 @@
       "uniques": 0
     },
     "2026-12-15": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-16": {
       "count": 0,
       "uniques": 0
     }
