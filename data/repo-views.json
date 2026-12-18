@@ -55,6 +55,10 @@
     "2026-12-16": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 2,
+      "uniques": 2
     }
   },
   "BotSec-Shortener-Client": {
@@ -123,6 +127,10 @@
       "uniques": 0
     },
     "2026-12-16": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-17": {
       "count": 0,
       "uniques": 0
     }
@@ -261,6 +269,10 @@
     "2026-12-16": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "DomaiNation": {
@@ -331,6 +343,10 @@
     "2026-12-16": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "EnvStackUI": {
@@ -399,6 +415,10 @@
       "uniques": 0
     },
     "2026-12-16": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-17": {
       "count": 0,
       "uniques": 0
     }
@@ -683,6 +703,10 @@
       "uniques": 0
     },
     "2026-12-16": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-17": {
       "count": 0,
       "uniques": 0
     }
@@ -1027,6 +1051,10 @@
     "2026-12-16": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "SplitConnect": {
@@ -1159,6 +1187,10 @@
     "2026-12-16": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "UniDevUI-Portable": {
@@ -1229,6 +1261,10 @@
     "2026-12-16": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 2,
+      "uniques": 1
     }
   },
   "WideGit": {
@@ -1365,6 +1401,10 @@
     "2026-12-16": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "WinSlim": {
@@ -1433,6 +1473,10 @@
       "uniques": 1
     },
     "2026-12-16": {
+      "count": 2,
+      "uniques": 1
+    },
+    "2026-12-17": {
       "count": 2,
       "uniques": 1
     }
@@ -1505,6 +1549,10 @@
     "2026-12-16": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "ZedCopy": {
@@ -1573,6 +1621,10 @@
       "uniques": 0
     },
     "2026-12-16": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-17": {
       "count": 0,
       "uniques": 0
     }
@@ -1645,6 +1697,10 @@
     "2026-12-16": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "mcpilot-server": {
@@ -1705,6 +1761,10 @@
       "uniques": 0
     },
     "2026-12-16": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-17": {
       "count": 0,
       "uniques": 0
     }
