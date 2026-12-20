@@ -4,7 +4,7 @@
 
 <h1 align="center">Aozora Kenzu</h1>
 
-<p align="center"><strong>Portable Windows developer tools — zero-install, zero WebView2.</strong></p>
+<p align="center"><strong>Portable Windows developer tools — zero-install.</strong></p>
 
 <p align="center">
   <a href="https://botsec.dev"><img src="https://badges.botsec.dev/badge/botsec.dev-21262D?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
