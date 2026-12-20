@@ -63,9 +63,17 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "AppDock": {
+    "2026-12-06": {
+      "count": 0,
+      "uniques": 0
+    },
     "2026-12-07": {
       "count": 0,
       "uniques": 0
@@ -115,8 +123,8 @@
       "uniques": 0
     },
     "2026-12-19": {
-      "count": 0,
-      "uniques": 0
+      "count": 1,
+      "uniques": 1
     },
     "2026-12-20": {
       "count": 0,
@@ -199,6 +207,10 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "BotSec-TempMail-Desktop": {
@@ -277,6 +289,10 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "Build-Cleaner": {
@@ -345,6 +361,10 @@
       "uniques": 0
     },
     "2026-12-18": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-19": {
       "count": 0,
       "uniques": 0
     }
@@ -425,6 +445,10 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "EnvStackUI": {
@@ -501,6 +525,10 @@
       "uniques": 0
     },
     "2026-12-18": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-19": {
       "count": 0,
       "uniques": 0
     }
@@ -581,6 +609,10 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "Free-IPDB": {
@@ -659,6 +691,10 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "GCopilotUI": {
@@ -729,6 +765,10 @@
     "2026-12-18": {
       "count": 4,
       "uniques": 1
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "IP-Threats-Collections": {
@@ -805,6 +845,68 @@
       "uniques": 0
     },
     "2026-12-18": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
+    }
+  },
+  "KryonDesk": {
+    "2026-12-07": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-08": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-09": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-14": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-15": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-16": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-18": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-20": {
       "count": 0,
       "uniques": 0
     }
@@ -885,6 +987,10 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "MeNote": {
@@ -963,6 +1069,10 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "MuGenAI": {
@@ -1029,6 +1139,10 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "MuGenAI-CEF": {
@@ -1091,6 +1205,10 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "QuickFind": {
@@ -1235,6 +1353,10 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 2,
+      "uniques": 1
     }
   },
   "SysBar": {
@@ -1371,6 +1493,10 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "UniDevUI-Portable": {
@@ -1449,6 +1575,10 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "WideGit": {
@@ -1525,6 +1655,10 @@
       "uniques": 0
     },
     "2026-12-18": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-19": {
       "count": 0,
       "uniques": 0
     }
@@ -1679,6 +1813,10 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 2,
+      "uniques": 1
     }
   },
   "Windows-Path-Manager": {
@@ -1755,6 +1893,10 @@
       "uniques": 0
     },
     "2026-12-18": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-19": {
       "count": 0,
       "uniques": 0
     }
@@ -1917,6 +2059,10 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "mcpilot-server": {
@@ -1985,6 +2131,10 @@
       "uniques": 0
     },
     "2026-12-18": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-19": {
       "count": 0,
       "uniques": 0
     }
