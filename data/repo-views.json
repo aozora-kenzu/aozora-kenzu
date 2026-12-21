@@ -211,6 +211,10 @@
     "2026-12-19": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-20": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "BotSec-TempMail-Desktop": {
@@ -367,6 +371,10 @@
     "2026-12-19": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-20": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "DomaiNation": {
@@ -447,6 +455,10 @@
       "uniques": 0
     },
     "2026-12-19": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-20": {
       "count": 0,
       "uniques": 0
     }
@@ -613,6 +625,10 @@
     "2026-12-19": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-20": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "Free-IPDB": {
@@ -695,6 +711,10 @@
     "2026-12-19": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-20": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "GCopilotUI": {
@@ -767,6 +787,10 @@
       "uniques": 1
     },
     "2026-12-19": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-20": {
       "count": 0,
       "uniques": 0
     }
@@ -1073,6 +1097,10 @@
     "2026-12-19": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-20": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "MuGenAI": {
@@ -1291,6 +1319,10 @@
     "2026-12-19": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-20": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "SplitConnect": {
@@ -1413,6 +1445,10 @@
       "uniques": 0
     },
     "2026-12-20": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-21": {
       "count": 0,
       "uniques": 0
     }
@@ -1733,6 +1769,10 @@
       "uniques": 0
     },
     "2026-12-19": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-20": {
       "count": 0,
       "uniques": 0
     }
@@ -2063,6 +2103,10 @@
     "2026-12-19": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-20": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "mcpilot-server": {
@@ -2135,6 +2179,10 @@
       "uniques": 0
     },
     "2026-12-19": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-20": {
       "count": 0,
       "uniques": 0
     }
