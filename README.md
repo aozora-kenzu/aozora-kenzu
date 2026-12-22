@@ -37,41 +37,41 @@ Download all releases at **[apps.botsec.dev](https://apps.botsec.dev)** — sour
 
 | App | Description | Stack |
 | :--- | :--- | :--- |
-| <img src="https://apps.botsec.dev/icons/kryondesk.png" width="18" height="18" align="top" alt=""> [**KryonDesk**](https://github.com/aozora-kenzu/KryonDesk) | Multi-provider AI agentic desktop workspace for OpenAI, OpenRouter, Anthropic, Gemini, and GitHub Copilot CLI | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/agydesk.png" width="18" height="18" align="top" alt=""> [**AgyDesk**](https://github.com/aozora-kenzu/AgyDesk) | Desktop workspace for Google Antigravity CLI with isolated OAuth, live quotas, rewind, and MCP tools | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/gcopilotui.png" width="18" height="18" align="top" alt=""> [**GCopilotUI**](https://github.com/aozora-kenzu/GCopilotUI) | Terminal-free GUI for the official GitHub Copilot CLI (ACP) with OAuth, PAT, and BYOK auth | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/apideskui.png" width="18" height="18" align="top" alt=""> [**APIDeskUI**](https://github.com/aozora-kenzu/APIDeskUI) | Coding agent and chat GUI for custom LLM APIs (OpenAI-compatible, Anthropic, Gemini) with built-in tools and MCP client | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/mcpilotui.png" width="18" height="18" align="top" alt=""> [**MCPilotUI**](https://github.com/aozora-kenzu/MCPilotUI) | Local MCP server manager with Cloudflare Tunnel and self-hosted frp tunnel modes | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/mugenai.png" width="18" height="18" align="top" alt=""> [**MuGenAI**](https://github.com/aozora-kenzu/MuGenAI) | Portable desktop client for Muse and Gemini | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/mugenai-cef.png" width="18" height="18" align="top" alt=""> [**MuGenAI-CEF**](https://github.com/aozora-kenzu/MuGenAI-CEF) | Multi-account CEF edition of the Muse and Gemini desktop client | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/muse-desktop.png" width="18" height="18" align="top" alt=""> [**Muse-Desktop**](https://github.com/aozora-kenzu/Muse-Desktop) | Unofficial portable multi-account desktop client for Muse AI | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/kryondesk.png" width="18" height="18" align="top" alt=""> [**KryonDesk**](https://github.com/aozora-kenzu/KryonDesk) | Multi-provider AI coding agent workspace | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/agydesk.png" width="18" height="18" align="top" alt=""> [**AgyDesk**](https://github.com/aozora-kenzu/AgyDesk) | Google Antigravity CLI desktop workspace | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/gcopilotui.png" width="18" height="18" align="top" alt=""> [**GCopilotUI**](https://github.com/aozora-kenzu/GCopilotUI) | GUI for GitHub Copilot CLI | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/apideskui.png" width="18" height="18" align="top" alt=""> [**APIDeskUI**](https://github.com/aozora-kenzu/APIDeskUI) | Coding agent for custom LLM APIs | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/mcpilotui.png" width="18" height="18" align="top" alt=""> [**MCPilotUI**](https://github.com/aozora-kenzu/MCPilotUI) | Local MCP server & tunnel manager | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/mugenai.png" width="18" height="18" align="top" alt=""> [**MuGenAI**](https://github.com/aozora-kenzu/MuGenAI) | Desktop client for Muse & Gemini | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/mugenai-cef.png" width="18" height="18" align="top" alt=""> [**MuGenAI-CEF**](https://github.com/aozora-kenzu/MuGenAI-CEF) | Multi-account Muse & Gemini client (CEF) | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/muse-desktop.png" width="18" height="18" align="top" alt=""> [**Muse-Desktop**](https://github.com/aozora-kenzu/Muse-Desktop) | Multi-account Muse AI desktop client | 🟢 C# |
 
 ### Developer & DevOps Tools
 
 | App | Description | Stack |
 | :--- | :--- | :--- |
-| <img src="https://apps.botsec.dev/icons/envstackui.png" width="18" height="18" align="top" alt=""> [**EnvStackUI_v2**](https://github.com/aozora-kenzu/EnvStackUI_v2) | Local dev stack & multi-runtime manager (Apache, Nginx, PHP, MariaDB, PostgreSQL, Redis, Mailpit) with auto vhosts and local SSL | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/unidevui.png" width="18" height="18" align="top" alt=""> [**UniDevUI-Portable**](https://github.com/aozora-kenzu/UniDevUI-Portable) | Developer runtimes and multi-ecosystem package manager (winget, Scoop, Chocolatey) | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/domaination.png" width="18" height="18" align="top" alt=""> [**DomaiNation**](https://github.com/aozora-kenzu/DomaiNation) | Cloudflare multi-account manager for DNS, SSL/TLS, WAF, redirects, and Zero Trust tunnels | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/dockdesk.png" width="18" height="18" align="top" alt=""> [**DockDesk**](https://github.com/aozora-kenzu/DockDesk) | Multi-VPS readiness auditing, Docker Engine lifecycle, image management, and container orchestration over SSH | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/widegit.png" width="18" height="18" align="top" alt=""> [**WideGit**](https://github.com/aozora-kenzu/WideGit) | Portable Git clone and pull manager with parallel repository scanning | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/terminal-beautifier.png" width="18" height="18" align="top" alt=""> [**Terminal-Beautifier**](https://github.com/aozora-kenzu/Terminal-Beautifier) | One-click PowerShell, CMD, and Windows Terminal beautifier with Starship presets | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/windows-path-manager.png" width="18" height="18" align="top" alt=""> [**Windows-Path-Manager**](https://github.com/aozora-kenzu/Windows-Path-Manager) | User PATH manager (HKCU, no admin) with snapshots and conflict detection | 🔵 TS |
-| <img src="https://apps.botsec.dev/icons/build-cleaner.png" width="18" height="18" align="top" alt=""> [**Build-Cleaner**](https://github.com/aozora-kenzu/Build-Cleaner) | Scans and cleans developer build artifacts and temporary caches | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/zedcopy.png" width="18" height="18" align="top" alt=""> [**ZedCopy**](https://github.com/aozora-kenzu/ZedCopy) | Multi-threaded Robocopy GUI with safe recursive deletion and internet speed test | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/winftp.png" width="18" height="18" align="top" alt=""> [**WinFTP**](https://github.com/aozora-kenzu/WinFTP) | Dual-pane FTP, FTPS, SFTP, and SSH client with an encrypted vault | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/envstackui.png" width="18" height="18" align="top" alt=""> [**EnvStackUI_v2**](https://github.com/aozora-kenzu/EnvStackUI_v2) | Local dev stack & runtime manager | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/unidevui.png" width="18" height="18" align="top" alt=""> [**UniDevUI-Portable**](https://github.com/aozora-kenzu/UniDevUI-Portable) | Runtimes & package manager GUI | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/domaination.png" width="18" height="18" align="top" alt=""> [**DomaiNation**](https://github.com/aozora-kenzu/DomaiNation) | Cloudflare DNS & tunnel manager | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/dockdesk.png" width="18" height="18" align="top" alt=""> [**DockDesk**](https://github.com/aozora-kenzu/DockDesk) | Docker & multi-VPS manager over SSH | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/widegit.png" width="18" height="18" align="top" alt=""> [**WideGit**](https://github.com/aozora-kenzu/WideGit) | Git clone & pull manager | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/terminal-beautifier.png" width="18" height="18" align="top" alt=""> [**Terminal-Beautifier**](https://github.com/aozora-kenzu/Terminal-Beautifier) | PowerShell & Windows Terminal beautifier | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/windows-path-manager.png" width="18" height="18" align="top" alt=""> [**Windows-Path-Manager**](https://github.com/aozora-kenzu/Windows-Path-Manager) | User PATH manager, no admin | 🔵 TS |
+| <img src="https://apps.botsec.dev/icons/build-cleaner.png" width="18" height="18" align="top" alt=""> [**Build-Cleaner**](https://github.com/aozora-kenzu/Build-Cleaner) | Build artifact & cache cleaner | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/zedcopy.png" width="18" height="18" align="top" alt=""> [**ZedCopy**](https://github.com/aozora-kenzu/ZedCopy) | Multi-threaded Robocopy GUI | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/winftp.png" width="18" height="18" align="top" alt=""> [**WinFTP**](https://github.com/aozora-kenzu/WinFTP) | FTP/SFTP/SSH dual-pane client | 🟢 C# |
 
 ### System & Productivity
 
 | App | Description | Stack |
 | :--- | :--- | :--- |
-| <img src="https://apps.botsec.dev/icons/sysbar.png" width="18" height="18" align="top" alt=""> [**SysBar**](https://github.com/aozora-kenzu/SysBar) | Ultra-lightweight native C++ taskbar system monitor (CPU, GPU, RAM, disk, network) | 🔴 C++ |
-| <img src="https://apps.botsec.dev/icons/appdock.png" width="18" height="18" align="top" alt=""> [**AppDock**](https://github.com/aozora-kenzu/AppDock) | macOS-style dock and launchpad application launcher for Windows | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/winslim.png" width="18" height="18" align="top" alt=""> [**WinSlim**](https://github.com/aozora-kenzu/WinSlim) | Windows debloater, optimizer, Defender controller, and shell customizer | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/quickfind.png" width="18" height="18" align="top" alt=""> [**QuickFind**](https://github.com/aozora-kenzu/QuickFind) | Instant file and folder search with NTFS MFT indexing and live preview | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/splitconnect.png" width="18" height="18" align="top" alt=""> [**SplitConnect**](https://github.com/aozora-kenzu/SplitConnect) | Per-application network adapter router (SOCKS5 / HTTP CONNECT, bound DNS) | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/menote.png" width="18" height="18" align="top" alt=""> [**MeNote**](https://github.com/aozora-kenzu/MeNote) | Offline encrypted notepad vault and multi-format note manager | 🔵 TS |
-| <img src="https://apps.botsec.dev/logo.png" width="18" height="18" align="top" alt=""> [**BotSec-TempMail-Desktop**](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop) | Receive-only temporary email client for Windows | 🟠 Rust |
+| <img src="https://apps.botsec.dev/icons/sysbar.png" width="18" height="18" align="top" alt=""> [**SysBar**](https://github.com/aozora-kenzu/SysBar) | Native taskbar system monitor | 🔴 C++ |
+| <img src="https://apps.botsec.dev/icons/appdock.png" width="18" height="18" align="top" alt=""> [**AppDock**](https://github.com/aozora-kenzu/AppDock) | macOS-style dock & launcher | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/winslim.png" width="18" height="18" align="top" alt=""> [**WinSlim**](https://github.com/aozora-kenzu/WinSlim) | Windows debloater & optimizer | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/quickfind.png" width="18" height="18" align="top" alt=""> [**QuickFind**](https://github.com/aozora-kenzu/QuickFind) | Instant file search (NTFS MFT) | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/splitconnect.png" width="18" height="18" align="top" alt=""> [**SplitConnect**](https://github.com/aozora-kenzu/SplitConnect) | Per-app network adapter router | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/menote.png" width="18" height="18" align="top" alt=""> [**MeNote**](https://github.com/aozora-kenzu/MeNote) | Offline encrypted notes vault | 🔵 TS |
+| <img src="https://apps.botsec.dev/logo.png" width="18" height="18" align="top" alt=""> [**BotSec-TempMail-Desktop**](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop) | Temporary email client | 🟠 Rust |
 
 
 <p align="center">
