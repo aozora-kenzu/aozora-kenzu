@@ -37,7 +37,7 @@ Download all releases at **[apps.botsec.dev](https://apps.botsec.dev)** — sour
 
 | App | Description | Stack |
 | :--- | :--- | :--- |
-| <img src="https://apps.botsec.dev/icons/kryondesk.png" width="18" height="18" align="top" alt=""> [**KryonDesk**](https://github.com/aozora-kenzu/KryonDesk) | Multi-provider AI agentic workspace for OpenAI, Anthropic, Gemini & Copilot CLI | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/kryondesk.png" width="18" height="18" align="top" alt=""> [**KryonDesk**](https://github.com/aozora-kenzu/KryonDesk) | Multi-provider AI agentic desktop workspace for OpenAI, Anthropic, Gemini & Copilot CLI | 🟢 C# |
 | <img src="https://apps.botsec.dev/icons/agydesk.png" width="18" height="18" align="top" alt=""> [**AgyDesk**](https://github.com/aozora-kenzu/AgyDesk) | Desktop workspace for Google Antigravity CLI with quotas, rewind & MCP tools | 🟢 C# |
 | <img src="https://apps.botsec.dev/icons/gcopilotui.png" width="18" height="18" align="top" alt=""> [**GCopilotUI**](https://github.com/aozora-kenzu/GCopilotUI) | Terminal-free GUI for the official GitHub Copilot CLI with OAuth, PAT & BYOK | 🟢 C# |
 | <img src="https://apps.botsec.dev/icons/apideskui.png" width="18" height="18" align="top" alt=""> [**APIDeskUI**](https://github.com/aozora-kenzu/APIDeskUI) | Coding agent & chat GUI for custom LLM APIs with built-in tools and MCP client | 🟢 C# |
@@ -66,10 +66,10 @@ Download all releases at **[apps.botsec.dev](https://apps.botsec.dev)** — sour
 | App | Description | Stack |
 | :--- | :--- | :--- |
 | <img src="https://apps.botsec.dev/icons/sysbar.png" width="18" height="18" align="top" alt=""> [**SysBar**](https://github.com/aozora-kenzu/SysBar) | Ultra-lightweight native C++ taskbar monitor: CPU, GPU, RAM, disk & network | 🔴 C++ |
-| <img src="https://apps.botsec.dev/icons/appdock.png" width="18" height="18" align="top" alt=""> [**AppDock**](https://github.com/aozora-kenzu/AppDock) | macOS-style dock, launchpad & top status bar application launcher for Windows | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/appdock.png" width="18" height="18" align="top" alt=""> [**AppDock**](https://github.com/aozora-kenzu/AppDock) | macOS-style dock, launchpad & top status bar app launcher for Windows | 🟢 C# |
 | <img src="https://apps.botsec.dev/icons/winslim.png" width="18" height="18" align="top" alt=""> [**WinSlim**](https://github.com/aozora-kenzu/WinSlim) | Windows debloater, optimizer, Defender controller & shell customizer | 🟢 C# |
 | <img src="https://apps.botsec.dev/icons/quickfind.png" width="18" height="18" align="top" alt=""> [**QuickFind**](https://github.com/aozora-kenzu/QuickFind) | Instant file & folder search with NTFS MFT indexing and live file preview | 🟢 C# |
-| <img src="https://apps.botsec.dev/icons/splitconnect.png" width="18" height="18" align="top" alt=""> [**SplitConnect**](https://github.com/aozora-kenzu/SplitConnect) | Per-application network adapter router with SOCKS5/HTTP CONNECT & bound DNS | 🟢 C# |
+| <img src="https://apps.botsec.dev/icons/splitconnect.png" width="18" height="18" align="top" alt=""> [**SplitConnect**](https://github.com/aozora-kenzu/SplitConnect) | Per-app network adapter router with SOCKS5/HTTP CONNECT and bound DNS | 🟢 C# |
 | <img src="https://apps.botsec.dev/icons/menote.png" width="18" height="18" align="top" alt=""> [**MeNote**](https://github.com/aozora-kenzu/MeNote) | Offline encrypted notepad vault and multi-format note manager for Windows | 🔵 TS |
 | <img src="https://apps.botsec.dev/logo.png" width="18" height="18" align="top" alt=""> [**BotSec-TempMail-Desktop**](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop) | Receive-only temporary email client for Windows with instant inbox access | 🟠 Rust |
 
