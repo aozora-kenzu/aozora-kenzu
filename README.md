@@ -33,36 +33,42 @@ Free, portable, single-file Windows applications built with .NET 10 and Avalonia
 
 ### AI Desktop & Coding Agents
 
-- **[KryonDesk](https://github.com/aozora-kenzu/KryonDesk)** — portable multi-provider AI agentic desktop workspace for OpenAI, OpenRouter, Anthropic, Gemini, and GitHub Copilot CLI.
-- **[AgyDesk](https://github.com/aozora-kenzu/AgyDesk)** — desktop workspace for Google Antigravity CLI with isolated OAuth, live quotas, rewind, and MCP tools.
-- **[GCopilotUI](https://github.com/aozora-kenzu/GCopilotUI)** — terminal-free GUI for the official GitHub Copilot CLI (ACP) with OAuth, PAT, and BYOK auth.
-- **[APIDeskUI](https://github.com/aozora-kenzu/APIDeskUI)** — coding agent and chat GUI for custom LLM APIs (OpenAI-compatible, Anthropic, Gemini) with built-in tools and an MCP client.
-- **[MuGenAI](https://github.com/aozora-kenzu/MuGenAI)** — portable desktop client for Muse and Gemini.
-- **[MuGenAI-CEF](https://github.com/aozora-kenzu/MuGenAI-CEF)** — multi-account CEF edition of the Muse and Gemini desktop client.
-- **[Muse-Desktop](https://github.com/aozora-kenzu/Muse-Desktop)** — unofficial portable multi-account desktop client for Muse AI.
-- **[MCPilotUI](https://github.com/aozora-kenzu/MCPilotUI)** — local MCP server manager with Cloudflare Tunnel and self-hosted frp tunnel modes.
+| App | Description | Download |
+| --- | --- | :---: |
+| **[KryonDesk](https://github.com/aozora-kenzu/KryonDesk)** | Portable multi-provider AI agentic desktop workspace for OpenAI, OpenRouter, Anthropic, Gemini, and GitHub Copilot CLI. | [Download](https://github.com/aozora-kenzu/KryonDesk/releases/latest) |
+| **[AgyDesk](https://github.com/aozora-kenzu/AgyDesk)** | Desktop workspace for Google Antigravity CLI with isolated OAuth, live quotas, rewind, and MCP tools. | [Download](https://github.com/aozora-kenzu/AgyDesk/releases/latest) |
+| **[GCopilotUI](https://github.com/aozora-kenzu/GCopilotUI)** | Terminal-free GUI for the official GitHub Copilot CLI (ACP) with OAuth, PAT, and BYOK auth. | [Download](https://github.com/aozora-kenzu/GCopilotUI/releases/latest) |
+| **[APIDeskUI](https://github.com/aozora-kenzu/APIDeskUI)** | Coding agent and chat GUI for custom LLM APIs (OpenAI-compatible, Anthropic, Gemini) with built-in tools and an MCP client. | [Download](https://github.com/aozora-kenzu/APIDeskUI/releases/latest) |
+| **[MuGenAI](https://github.com/aozora-kenzu/MuGenAI)** | Portable desktop client for Muse and Gemini. | [Download](https://github.com/aozora-kenzu/MuGenAI/releases/latest) |
+| **[MuGenAI-CEF](https://github.com/aozora-kenzu/MuGenAI-CEF)** | Multi-account CEF edition of the Muse and Gemini desktop client. | [Download](https://github.com/aozora-kenzu/MuGenAI-CEF/releases/latest) |
+| **[Muse-Desktop](https://github.com/aozora-kenzu/Muse-Desktop)** | Unofficial portable multi-account desktop client for Muse AI. | [Download](https://github.com/aozora-kenzu/Muse-Desktop/releases/latest) |
+| **[MCPilotUI](https://github.com/aozora-kenzu/MCPilotUI)** | Local MCP server manager with Cloudflare Tunnel and self-hosted frp tunnel modes. | [Download](https://github.com/aozora-kenzu/MCPilotUI/releases/latest) |
 
 ### Developer Tools
 
-- **[EnvStackUI_v2](https://github.com/aozora-kenzu/EnvStackUI_v2)** — portable local dev stack and multi-runtime manager (Apache, Nginx, PHP, MariaDB, PostgreSQL, Redis, Mailpit) with auto vhosts and local SSL.
-- **[UniDevUI-Portable](https://github.com/aozora-kenzu/UniDevUI-Portable)** — developer runtimes and multi-ecosystem package manager (winget, Scoop, Chocolatey).
-- **[DomaiNation](https://github.com/aozora-kenzu/DomaiNation)** — Cloudflare multi-account manager for DNS, SSL/TLS, WAF, redirects, and Zero Trust tunnels.
-- **[WideGit](https://github.com/aozora-kenzu/WideGit)** — portable Git clone and pull manager with parallel repository scanning.
-- **[Terminal-Beautifier](https://github.com/aozora-kenzu/Terminal-Beautifier)** — one-click PowerShell, CMD, and Windows Terminal beautifier with Starship presets.
-- **[Windows-Path-Manager](https://github.com/aozora-kenzu/Windows-Path-Manager)** — user PATH manager (HKCU, no admin) with snapshots and conflict detection.
-- **[Build-Cleaner](https://github.com/aozora-kenzu/Build-Cleaner)** — scans and cleans developer build artifacts and temporary caches.
-- **[ZedCopy](https://github.com/aozora-kenzu/ZedCopy)** — multi-threaded Robocopy GUI with safe recursive deletion and internet speed test.
-- **[WinFTP](https://github.com/aozora-kenzu/WinFTP)** — dual-pane FTP, FTPS, SFTP, and SSH client with an encrypted vault.
+| App | Description | Download |
+| --- | --- | :---: |
+| **[EnvStackUI_v2](https://github.com/aozora-kenzu/EnvStackUI_v2)** | Portable local dev stack and multi-runtime manager (Apache, Nginx, PHP, MariaDB, PostgreSQL, Redis, Mailpit) with auto vhosts and local SSL. | [Download](https://github.com/aozora-kenzu/EnvStackUI_v2/releases/latest) |
+| **[UniDevUI-Portable](https://github.com/aozora-kenzu/UniDevUI-Portable)** | Developer runtimes and multi-ecosystem package manager (winget, Scoop, Chocolatey). | [Download](https://github.com/aozora-kenzu/UniDevUI-Portable/releases/latest) |
+| **[DomaiNation](https://github.com/aozora-kenzu/DomaiNation)** | Cloudflare multi-account manager for DNS, SSL/TLS, WAF, redirects, and Zero Trust tunnels. | [Download](https://github.com/aozora-kenzu/DomaiNation/releases/latest) |
+| **[WideGit](https://github.com/aozora-kenzu/WideGit)** | Portable Git clone and pull manager with parallel repository scanning. | [Download](https://github.com/aozora-kenzu/WideGit/releases/latest) |
+| **[Terminal-Beautifier](https://github.com/aozora-kenzu/Terminal-Beautifier)** | One-click PowerShell, CMD, and Windows Terminal beautifier with Starship presets. | [Download](https://github.com/aozora-kenzu/Terminal-Beautifier/releases/latest) |
+| **[Windows-Path-Manager](https://github.com/aozora-kenzu/Windows-Path-Manager)** | User PATH manager (HKCU, no admin) with snapshots and conflict detection. | [Download](https://github.com/aozora-kenzu/Windows-Path-Manager/releases/latest) |
+| **[Build-Cleaner](https://github.com/aozora-kenzu/Build-Cleaner)** | Scans and cleans developer build artifacts and temporary caches. | [Download](https://github.com/aozora-kenzu/Build-Cleaner/releases/latest) |
+| **[ZedCopy](https://github.com/aozora-kenzu/ZedCopy)** | Multi-threaded Robocopy GUI with safe recursive deletion and internet speed test. | [Download](https://github.com/aozora-kenzu/ZedCopy/releases/latest) |
+| **[WinFTP](https://github.com/aozora-kenzu/WinFTP)** | Dual-pane FTP, FTPS, SFTP, and SSH client with an encrypted vault. | [Download](https://github.com/aozora-kenzu/WinFTP/releases/latest) |
 
 ### System & Productivity
 
-- **[SysBar](https://github.com/aozora-kenzu/SysBar)** — ultra-lightweight native C++ taskbar system monitor (CPU, GPU, RAM, disk, network).
-- **[AppDock](https://github.com/aozora-kenzu/AppDock)** — macOS-style dock and launchpad application launcher for Windows.
-- **[WinSlim](https://github.com/aozora-kenzu/WinSlim)** — Windows debloater, optimizer, Defender controller, and shell customizer.
-- **[QuickFind](https://github.com/aozora-kenzu/QuickFind)** — instant file and folder search with NTFS MFT indexing and live preview.
-- **[SplitConnect](https://github.com/aozora-kenzu/SplitConnect)** — per-application network adapter router (SOCKS5/HTTP CONNECT, bound DNS).
-- **[MeNote](https://github.com/aozora-kenzu/MeNote)** — offline encrypted notepad vault and multi-format note manager.
-- **[BotSec-TempMail-Desktop](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop)** — receive-only temporary email client for Windows.
+| App | Description | Download |
+| --- | --- | :---: |
+| **[SysBar](https://github.com/aozora-kenzu/SysBar)** | Ultra-lightweight native C++ taskbar system monitor (CPU, GPU, RAM, disk, network). | [Download](https://github.com/aozora-kenzu/SysBar/releases/latest) |
+| **[AppDock](https://github.com/aozora-kenzu/AppDock)** | macOS-style dock and launchpad application launcher for Windows. | [Download](https://github.com/aozora-kenzu/AppDock/releases/latest) |
+| **[WinSlim](https://github.com/aozora-kenzu/WinSlim)** | Windows debloater, optimizer, Defender controller, and shell customizer. | [Download](https://github.com/aozora-kenzu/WinSlim/releases/latest) |
+| **[QuickFind](https://github.com/aozora-kenzu/QuickFind)** | Instant file and folder search with NTFS MFT indexing and live preview. | [Download](https://github.com/aozora-kenzu/QuickFind/releases/latest) |
+| **[SplitConnect](https://github.com/aozora-kenzu/SplitConnect)** | Per-application network adapter router (SOCKS5/HTTP CONNECT, bound DNS). | [Download](https://github.com/aozora-kenzu/SplitConnect/releases/latest) |
+| **[MeNote](https://github.com/aozora-kenzu/MeNote)** | Offline encrypted notepad vault and multi-format note manager. | [Download](https://github.com/aozora-kenzu/MeNote/releases/latest) |
+| **[BotSec-TempMail-Desktop](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop)** | Receive-only temporary email client for Windows. | [Download](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop/releases/latest) |
 
 <p align="center">
   <img src="https://github.com/aozora-kenzu/aozora-kenzu/blob/main/github-metrics.svg" alt="Metrics">
