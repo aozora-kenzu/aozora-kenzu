@@ -11,6 +11,7 @@
   <a href="https://github.com/aozora-kenzu"><img src="https://badges.botsec.dev/badge/Kolaka%2C%20Indonesia-21262D?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"></a>
   <img src="https://badges.botsec.dev/views/badge?id=aozora-kenzu" alt="Profile views">
   <img src="profile/repo-views.svg" alt="Repo views">
+  <a href="https://apps.botsec.dev"><img src="https://badges.botsec.dev/downloads/badge" alt="Total downloads"></a>
 </p>
 
 <p align="center">
