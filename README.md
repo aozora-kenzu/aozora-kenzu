@@ -12,6 +12,7 @@
   <img src="https://badges.botsec.dev/views/badge?id=aozora-kenzu" alt="Profile views">
   <img src="profile/repo-views.svg" alt="Repo views">
   <a href="https://apps.botsec.dev"><img src="https://badges.botsec.dev/downloads/badge" alt="Total downloads"></a>
+  <a href="https://sociabuzz.com/akz_team/tribe"><img src="https://badges.botsec.dev/badge/Donate-21262D?style=flat-square&logo=githubsponsors&logoColor=white" alt="Donate"></a>
 </p>
 
 <p align="center">
