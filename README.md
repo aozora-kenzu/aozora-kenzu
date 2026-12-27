@@ -74,6 +74,9 @@ Download all releases at **[apps.botsec.dev](https://apps.botsec.dev)** — sour
 | <img src="https://apps.botsec.dev/icons/splitconnect.png" width="18" height="18" align="top" alt=""> [**SplitConnect**](https://github.com/aozora-kenzu/SplitConnect) | Per-app network adapter router with SOCKS5/HTTP CONNECT and bound DNS | 🟢 C# |
 | <img src="https://apps.botsec.dev/icons/menote.png" width="18" height="18" align="top" alt=""> [**MeNote**](https://github.com/aozora-kenzu/MeNote) | Offline encrypted notepad vault and multi-format note manager for Windows | 🔵 TS |
 | <img src="https://apps.botsec.dev/logo.png" width="18" height="18" align="top" alt=""> [**BotSec-TempMail-Desktop**](https://github.com/aozora-kenzu/BotSec-TempMail-Desktop) | Receive-only temporary email client for Windows with instant inbox access | 🟠 Rust |
+| <img src="https://raw.githubusercontent.com/aozora-kenzu/CheckUS/main/src/CheckUS.App/Assets/appicon.png" width="18" height="18" align="top" alt=""> [**CheckUS**](https://github.com/aozora-kenzu/CheckUS) | Bulk email validator with native DNS MX checks, zero-send SMTP verification & SOCKS5 support | 🟢 C# |
+| <img src="https://raw.githubusercontent.com/aozora-kenzu/VSocks/main/src/VSocks.App/Assets/appicon.png" width="18" height="18" align="top" alt=""> [**VSocks**](https://github.com/aozora-kenzu/VSocks) | Free HTTP/SOCKS5 proxy manager & checker with latency, exit IP and anonymity detection | 🟢 C# |
+| <img src="https://raw.githubusercontent.com/aozora-kenzu/AuthZ/main/src/AuthZ.App/Assets/appicon.png" width="18" height="18" align="top" alt=""> [**AuthZ**](https://github.com/aozora-kenzu/AuthZ) | Portable 2FA/OTP authenticator with TOTP/HOTP, QR scanning & encrypted vault | 🟢 C# |
 
 
 <p align="center">
