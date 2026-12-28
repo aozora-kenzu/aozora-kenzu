@@ -95,6 +95,10 @@
     "2026-12-26": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-27": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "AgyDesk": {
@@ -257,6 +261,10 @@
       "uniques": 0
     },
     "2026-12-26": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-27": {
       "count": 0,
       "uniques": 0
     }
@@ -943,6 +951,10 @@
     "2026-12-26": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-27": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "DomaiNation": {
@@ -1395,6 +1407,10 @@
     "2026-12-26": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-27": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "GCopilotUI": {
@@ -1609,6 +1625,10 @@
       "uniques": 0
     },
     "2026-12-26": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-27": {
       "count": 0,
       "uniques": 0
     }
@@ -2121,6 +2141,10 @@
     "2026-12-26": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-27": {
+      "count": 2,
+      "uniques": 2
     }
   },
   "Muse-Desktop": {
@@ -2199,6 +2223,10 @@
     "2026-12-26": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-27": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "QuickFind": {
@@ -2307,6 +2335,10 @@
       "uniques": 0
     },
     "2026-12-26": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-27": {
       "count": 0,
       "uniques": 0
     }
@@ -2489,6 +2521,10 @@
     "2026-12-26": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-27": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "Terminal-Beautifier": {
@@ -2599,6 +2635,10 @@
     "2026-12-26": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-27": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "UniDevUI-Portable": {
@@ -3227,6 +3267,10 @@
     "2026-12-26": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-27": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "ZedCopy": {
@@ -3337,6 +3381,10 @@
     "2026-12-26": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-27": {
+      "count": 2,
+      "uniques": 1
     }
   },
   "countries-states-cities-database": {
@@ -3447,6 +3495,10 @@
     "2026-12-26": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-27": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "mcpilot-server": {
@@ -3547,6 +3599,10 @@
       "uniques": 0
     },
     "2026-12-26": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-27": {
       "count": 0,
       "uniques": 0
     }
