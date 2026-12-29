@@ -99,6 +99,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "AgyDesk": {
@@ -493,6 +497,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "BotSec-Shortener-Client": {
@@ -725,6 +733,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "Build-Cleaner": {
@@ -831,6 +843,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "CheckUS": {
@@ -895,6 +911,10 @@
       "uniques": 0
     },
     "2026-12-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-28": {
       "count": 0,
       "uniques": 0
     }
@@ -973,6 +993,10 @@
       "uniques": 0
     },
     "2026-12-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-28": {
       "count": 0,
       "uniques": 0
     }
@@ -1553,6 +1577,68 @@
     "2026-12-27": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
+    }
+  },
+  "Google-MCP": {
+    "2026-12-16": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-18": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-20": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-21": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-22": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-23": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-24": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-25": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-26": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-29": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "IP-Threats-Collections": {
@@ -1665,6 +1751,10 @@
       "uniques": 0
     },
     "2026-12-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-28": {
       "count": 0,
       "uniques": 0
     }
@@ -2153,6 +2243,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "MuGenAI-CEF": {
@@ -2251,6 +2345,10 @@
     "2026-12-27": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "Muse-Desktop": {
@@ -2451,6 +2549,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "SplitConnect": {
@@ -2637,6 +2739,10 @@
       "uniques": 0
     },
     "2026-12-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-28": {
       "count": 0,
       "uniques": 0
     }
@@ -3061,6 +3167,10 @@
       "uniques": 0
     },
     "2026-12-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-28": {
       "count": 0,
       "uniques": 0
     }
