@@ -177,6 +177,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "AppDock": {
@@ -267,6 +271,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "AuthZ": {
@@ -329,6 +337,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "BotSec-Downloads": {
@@ -401,6 +413,10 @@
       "uniques": 0
     },
     "2026-12-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-28": {
       "count": 0,
       "uniques": 0
     }
@@ -589,6 +605,10 @@
       "uniques": 0
     },
     "2026-12-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-28": {
       "count": 0,
       "uniques": 0
     }
@@ -1069,6 +1089,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "EnvStackUI": {
@@ -1181,6 +1205,10 @@
       "uniques": 0
     },
     "2026-12-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-28": {
       "count": 0,
       "uniques": 0
     }
@@ -1297,6 +1325,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "Free-IPDB": {
@@ -1409,6 +1441,10 @@
       "uniques": 0
     },
     "2026-12-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-28": {
       "count": 0,
       "uniques": 0
     }
@@ -1717,6 +1753,68 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
+    }
+  },
+  "KryonWeb": {
+    "2026-12-15": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-16": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-18": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-20": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-21": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-22": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-23": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-24": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-25": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-26": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "MCPilotUI": {
@@ -1831,6 +1929,10 @@
     "2026-12-27": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "MeNote": {
@@ -1943,6 +2045,10 @@
       "uniques": 0
     },
     "2026-12-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-28": {
       "count": 0,
       "uniques": 0
     }
@@ -2227,6 +2333,10 @@
     "2026-12-27": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-28": {
+      "count": 2,
+      "uniques": 1
     }
   },
   "QuickFind": {
@@ -2439,6 +2549,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "SysBar": {
@@ -2639,6 +2753,10 @@
     "2026-12-27": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "UniDevUI-Portable": {
@@ -2753,6 +2871,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "VSocks": {
@@ -2821,6 +2943,10 @@
       "uniques": 0
     },
     "2026-12-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-28": {
       "count": 0,
       "uniques": 0
     }
@@ -3043,6 +3169,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "WinSlim": {
@@ -3157,6 +3287,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "Windows-Path-Manager": {
@@ -3269,6 +3403,10 @@
       "uniques": 0
     },
     "2026-12-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-28": {
       "count": 0,
       "uniques": 0
     }
@@ -3385,6 +3523,10 @@
     "2026-12-27": {
       "count": 2,
       "uniques": 1
+    },
+    "2026-12-28": {
+      "count": 2,
+      "uniques": 1
     }
   },
   "countries-states-cities-database": {
@@ -3499,6 +3641,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "mcpilot-server": {
@@ -3603,6 +3749,10 @@
       "uniques": 0
     },
     "2026-12-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-28": {
       "count": 0,
       "uniques": 0
     }
