@@ -22,7 +22,7 @@ h1, h2, h3 { color: #58a6ff; }
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/>
                             </svg>
-                            38 Repositories
+                            39 Repositories
                         </h2>
                         <div class="row">
                             <section>
@@ -36,7 +36,7 @@ h1, h2, h3 { color: #58a6ff; }
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M2.5 7.775V2.75a.25.25 0 01.25-.25h5.025a.25.25 0 01.177.073l6.25 6.25a.25.25 0 010 .354l-5.025 5.025a.25.25 0 01-.354 0l-6.25-6.25a.25.25 0 01-.073-.177zm-1.5 0V2.75C1 1.784 1.784 1 2.75 1h5.025c.464 0 .91.184 1.238.513l6.25 6.25a1.75 1.75 0 010 2.474l-5.026 5.026a1.75 1.75 0 01-2.474 0l-6.25-6.25A1.75 1.75 0 011 7.775zM6 5a1 1 0 100 2 1 1 0 000-2z"/>
                                     </svg>
-                                    126 Releases
+                                    129 Releases
                                 </div>
                                 <div class="field">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -96,14 +96,14 @@ h1, h2, h3 { color: #58a6ff; }
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="354.22883162531116" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="354.22883162531116" y="0" width="49.82188156308339" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="404.0507131883946" y="0" width="25.020198496810828" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="429.0709116852054" y="0" width="9.914260607887368" height="8" fill="#012456"/>
-                    <rect mask="url(#languages-bar)" x="438.9851722930927" y="0" width="9.518629433727442" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="448.50380172682014" y="0" width="4.335114683805227" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="452.8389164106254" y="0" width="3.701009013301183" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="456.53992542392655" y="0" width="3.4600745760734286" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="353.886157577294" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="353.886157577294" y="0" width="50.98253595302575" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="404.8686935303198" y="0" width="24.52428737546337" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="429.39298090578313" y="0" width="10.008714332736455" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="439.40169523851955" y="0" width="9.32996609451483" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="448.73166133303437" y="0" width="4.249190841742594" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="452.980852174777" y="0" width="3.6276534190145435" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="456.60850559379156" y="0" width="3.3914944062084644" height="8" fill="#f1e05a"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -115,8 +115,8 @@ h1, h2, h3 { color: #58a6ff; }
                                 C#
                             </div>
                             <small>
-                                <div>12.6 MB</div>
-                                <div>77.01%</div>
+                                <div>12.9 MB</div>
+                                <div>76.93%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -128,7 +128,7 @@ h1, h2, h3 { color: #58a6ff; }
                             </div>
                             <small>
                                 <div>895 kB</div>
-                                <div>5.44%</div>
+                                <div>5.33%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -140,7 +140,7 @@ h1, h2, h3 { color: #58a6ff; }
                             </div>
                             <small>
                                 <div>340 kB</div>
-                                <div>2.07%</div>
+                                <div>2.03%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -152,7 +152,7 @@ h1, h2, h3 { color: #58a6ff; }
                             </div>
                             <small>
                                 <div>132 kB</div>
-                                <div>0.8%</div>
+                                <div>0.79%</div>
                             </small>
                         </div>
                     </section>
@@ -165,8 +165,8 @@ h1, h2, h3 { color: #58a6ff; }
                                 Rust
                             </div>
                             <small>
-                                <div>1.78 MB</div>
-                                <div>10.83%</div>
+                                <div>1.86 MB</div>
+                                <div>11.08%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -177,8 +177,8 @@ h1, h2, h3 { color: #58a6ff; }
                                 PowerShell
                             </div>
                             <small>
-                                <div>354 kB</div>
-                                <div>2.16%</div>
+                                <div>365 kB</div>
+                                <div>2.18%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -190,7 +190,7 @@ h1, h2, h3 { color: #58a6ff; }
                             </div>
                             <small>
                                 <div>155 kB</div>
-                                <div>0.94%</div>
+                                <div>0.92%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -202,7 +202,7 @@ h1, h2, h3 { color: #58a6ff; }
                             </div>
                             <small>
                                 <div>123 kB</div>
-                                <div>0.75%</div>
+                                <div>0.74%</div>
                             </small>
                         </div>
                     </section>
