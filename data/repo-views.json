@@ -107,6 +107,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "AgyDesk": {
@@ -191,6 +195,10 @@
       "uniques": 0
     },
     "2026-12-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-30": {
       "count": 0,
       "uniques": 0
     }
@@ -291,6 +299,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 2,
+      "uniques": 1
     }
   },
   "AuthZ": {
@@ -443,6 +455,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "BotSec-Links": {
@@ -523,6 +539,10 @@
       "uniques": 0
     },
     "2026-12-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-30": {
       "count": 0,
       "uniques": 0
     }
@@ -647,6 +667,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "BotSec-TempMail-Desktop": {
@@ -767,6 +791,10 @@
       "uniques": 0
     },
     "2026-12-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-30": {
       "count": 0,
       "uniques": 0
     }
@@ -1043,6 +1071,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "DomaiNation": {
@@ -1163,6 +1195,10 @@
       "uniques": 0
     },
     "2026-12-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-30": {
       "count": 0,
       "uniques": 0
     }
@@ -1531,6 +1567,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "GCopilotUI": {
@@ -1645,6 +1685,10 @@
     "2026-12-29": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "Google-MCP": {
@@ -1701,6 +1745,10 @@
       "uniques": 0
     },
     "2026-12-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-30": {
       "count": 0,
       "uniques": 0
     }
@@ -1825,6 +1873,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "KryonDesk": {
@@ -1919,6 +1971,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "KryonWeb": {
@@ -1981,6 +2037,10 @@
     "2026-12-29": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "MCPilotUI": {
@@ -2103,6 +2163,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "MeNote": {
@@ -2223,6 +2287,10 @@
       "uniques": 0
     },
     "2026-12-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-30": {
       "count": 0,
       "uniques": 0
     }
@@ -2531,6 +2599,10 @@
     "2026-12-29": {
       "count": 3,
       "uniques": 1
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "QuickFind": {
@@ -2653,6 +2725,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "SplitConnect": {
@@ -2759,6 +2835,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "SysBar": {
@@ -2851,6 +2931,10 @@
       "uniques": 0
     },
     "2026-12-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-30": {
       "count": 0,
       "uniques": 0
     }
@@ -2975,6 +3059,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "UniDevUI-Portable": {
@@ -3095,6 +3183,10 @@
       "uniques": 0
     },
     "2026-12-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-30": {
       "count": 0,
       "uniques": 0
     }
@@ -3297,6 +3389,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "WinFTP": {
@@ -3411,6 +3507,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 2,
+      "uniques": 1
     }
   },
   "WinSlim": {
@@ -3655,6 +3755,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "ZedCopy": {
@@ -3777,6 +3881,10 @@
     "2026-12-29": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "countries-states-cities-database": {
@@ -3957,6 +4065,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "mcpilot-server": {
@@ -4069,6 +4181,10 @@
       "uniques": 0
     },
     "2026-12-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-30": {
       "count": 0,
       "uniques": 0
     }
