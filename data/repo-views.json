@@ -373,6 +373,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "BotSec-Downloads": {
@@ -911,6 +915,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "CheckUS": {
@@ -983,6 +991,10 @@
       "uniques": 0
     },
     "2026-12-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-30": {
       "count": 0,
       "uniques": 0
     }
@@ -1323,6 +1335,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "EnvStackUI_v2": {
@@ -1443,6 +1459,10 @@
       "uniques": 0
     },
     "2026-12-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-30": {
       "count": 0,
       "uniques": 0
     }
@@ -2403,6 +2423,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "MuGenAI-CEF": {
@@ -2507,6 +2531,10 @@
       "uniques": 0
     },
     "2026-12-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-30": {
       "count": 0,
       "uniques": 0
     }
@@ -3267,6 +3295,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "WideGit": {
@@ -3633,6 +3665,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 3,
+      "uniques": 1
     }
   },
   "Windows-Path-Manager": {
@@ -4005,6 +4041,10 @@
       "uniques": 0
     },
     "2026-12-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-30": {
       "count": 0,
       "uniques": 0
     }
